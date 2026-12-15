@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-14T10:04:22.869534+00:00",
+  "generated_at": "2026-12-15T07:48:09.749836+00:00",
   "features": [
     {
       "type": "Feature",
@@ -47,6 +47,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.172943,
+          47.5031357
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99692",
+        "stop_id": "45130",
+        "stop_name": "NE 12th St & Olympia Ave NE",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Route 105 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
+        "description": "Affected stops:\r\nStop #45110 NE 12th St & NE 11th Pl (WB)\r\nStop #45120 NE 12th St & Redmond Ave NE (WB)\r\nStop #45130 NE 12th St & Olympia Ave NE (WB)\r\nStop #45140 NE 12th St & Lynnwood Ave NE (WB)\r\nStop #46600 NE 12th St & Lynnwood Ave NE (EB)\r\nStop #46610 NE 12th St & Pierce Pl NE (EB)\r\nStop #46620 NE 12th St & Redmond Ave NE (EB)\r\nStop #46630 NE 12th St & NE 11th Pl (EB)\r\n\nFor Route 105 to Renton Highlands get on/off at:\r\nStop #45090 Union Ave NE & NE 11th St (NB)\r\nThe temporary stop on Union Ave NE, just south of NE 12th St (NB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (WB)\r\nStop #56610 Kirkland Ave NE & NE 12th St (NB)\r\n\nFor Route 105 to Renton get on/off at:\r\nStop #54843 Harrington Ave NE & NE 12th St (SB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (EB)\r\nStop #46640 Union Ave NE & NE 12th St (SB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/105/S"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.168922,
           47.5029449
         ]
@@ -55,46 +75,6 @@
         "alert_id": "1_99692",
         "stop_id": "46620",
         "stop_name": "NE 12th St & Redmond Ave NE",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Route 105 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
-        "description": "Affected stops:\r\nStop #45110 NE 12th St & NE 11th Pl (WB)\r\nStop #45120 NE 12th St & Redmond Ave NE (WB)\r\nStop #45130 NE 12th St & Olympia Ave NE (WB)\r\nStop #45140 NE 12th St & Lynnwood Ave NE (WB)\r\nStop #46600 NE 12th St & Lynnwood Ave NE (EB)\r\nStop #46610 NE 12th St & Pierce Pl NE (EB)\r\nStop #46620 NE 12th St & Redmond Ave NE (EB)\r\nStop #46630 NE 12th St & NE 11th Pl (EB)\r\n\nFor Route 105 to Renton Highlands get on/off at:\r\nStop #45090 Union Ave NE & NE 11th St (NB)\r\nThe temporary stop on Union Ave NE, just south of NE 12th St (NB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (WB)\r\nStop #56610 Kirkland Ave NE & NE 12th St (NB)\r\n\nFor Route 105 to Renton get on/off at:\r\nStop #54843 Harrington Ave NE & NE 12th St (SB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (EB)\r\nStop #46640 Union Ave NE & NE 12th St (SB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/105/S"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.165833,
-          47.5029106
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99692",
-        "stop_id": "46630",
-        "stop_name": "NE 12th St & NE 11th Pl",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Route 105 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
-        "description": "Affected stops:\r\nStop #45110 NE 12th St & NE 11th Pl (WB)\r\nStop #45120 NE 12th St & Redmond Ave NE (WB)\r\nStop #45130 NE 12th St & Olympia Ave NE (WB)\r\nStop #45140 NE 12th St & Lynnwood Ave NE (WB)\r\nStop #46600 NE 12th St & Lynnwood Ave NE (EB)\r\nStop #46610 NE 12th St & Pierce Pl NE (EB)\r\nStop #46620 NE 12th St & Redmond Ave NE (EB)\r\nStop #46630 NE 12th St & NE 11th Pl (EB)\r\n\nFor Route 105 to Renton Highlands get on/off at:\r\nStop #45090 Union Ave NE & NE 11th St (NB)\r\nThe temporary stop on Union Ave NE, just south of NE 12th St (NB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (WB)\r\nStop #56610 Kirkland Ave NE & NE 12th St (NB)\r\n\nFor Route 105 to Renton get on/off at:\r\nStop #54843 Harrington Ave NE & NE 12th St (SB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (EB)\r\nStop #46640 Union Ave NE & NE 12th St (SB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/105/S"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.176437,
-          47.5031624
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99692",
-        "stop_id": "45140",
-        "stop_name": "NE 12th St & Lynnwood Ave NE",
         "alert_type": "Route Change",
         "status": "ongoing",
         "header": "Route 105 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
@@ -127,26 +107,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.172943,
-          47.5031357
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99692",
-        "stop_id": "45130",
-        "stop_name": "NE 12th St & Olympia Ave NE",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Route 105 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
-        "description": "Affected stops:\r\nStop #45110 NE 12th St & NE 11th Pl (WB)\r\nStop #45120 NE 12th St & Redmond Ave NE (WB)\r\nStop #45130 NE 12th St & Olympia Ave NE (WB)\r\nStop #45140 NE 12th St & Lynnwood Ave NE (WB)\r\nStop #46600 NE 12th St & Lynnwood Ave NE (EB)\r\nStop #46610 NE 12th St & Pierce Pl NE (EB)\r\nStop #46620 NE 12th St & Redmond Ave NE (EB)\r\nStop #46630 NE 12th St & NE 11th Pl (EB)\r\n\nFor Route 105 to Renton Highlands get on/off at:\r\nStop #45090 Union Ave NE & NE 11th St (NB)\r\nThe temporary stop on Union Ave NE, just south of NE 12th St (NB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (WB)\r\nStop #56610 Kirkland Ave NE & NE 12th St (NB)\r\n\nFor Route 105 to Renton get on/off at:\r\nStop #54843 Harrington Ave NE & NE 12th St (SB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (EB)\r\nStop #46640 Union Ave NE & NE 12th St (SB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/105/S"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.172844,
           47.5029984
         ]
@@ -167,6 +127,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.176437,
+          47.5031624
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99692",
+        "stop_id": "45140",
+        "stop_name": "NE 12th St & Lynnwood Ave NE",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Route 105 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
+        "description": "Affected stops:\r\nStop #45110 NE 12th St & NE 11th Pl (WB)\r\nStop #45120 NE 12th St & Redmond Ave NE (WB)\r\nStop #45130 NE 12th St & Olympia Ave NE (WB)\r\nStop #45140 NE 12th St & Lynnwood Ave NE (WB)\r\nStop #46600 NE 12th St & Lynnwood Ave NE (EB)\r\nStop #46610 NE 12th St & Pierce Pl NE (EB)\r\nStop #46620 NE 12th St & Redmond Ave NE (EB)\r\nStop #46630 NE 12th St & NE 11th Pl (EB)\r\n\nFor Route 105 to Renton Highlands get on/off at:\r\nStop #45090 Union Ave NE & NE 11th St (NB)\r\nThe temporary stop on Union Ave NE, just south of NE 12th St (NB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (WB)\r\nStop #56610 Kirkland Ave NE & NE 12th St (NB)\r\n\nFor Route 105 to Renton get on/off at:\r\nStop #54843 Harrington Ave NE & NE 12th St (SB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (EB)\r\nStop #46640 Union Ave NE & NE 12th St (SB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/105/S"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.165833,
+          47.5029106
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99692",
+        "stop_id": "46630",
+        "stop_name": "NE 12th St & NE 11th Pl",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Route 105 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
+        "description": "Affected stops:\r\nStop #45110 NE 12th St & NE 11th Pl (WB)\r\nStop #45120 NE 12th St & Redmond Ave NE (WB)\r\nStop #45130 NE 12th St & Olympia Ave NE (WB)\r\nStop #45140 NE 12th St & Lynnwood Ave NE (WB)\r\nStop #46600 NE 12th St & Lynnwood Ave NE (EB)\r\nStop #46610 NE 12th St & Pierce Pl NE (EB)\r\nStop #46620 NE 12th St & Redmond Ave NE (EB)\r\nStop #46630 NE 12th St & NE 11th Pl (EB)\r\n\nFor Route 105 to Renton Highlands get on/off at:\r\nStop #45090 Union Ave NE & NE 11th St (NB)\r\nThe temporary stop on Union Ave NE, just south of NE 12th St (NB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (WB)\r\nStop #56610 Kirkland Ave NE & NE 12th St (NB)\r\n\nFor Route 105 to Renton get on/off at:\r\nStop #54843 Harrington Ave NE & NE 12th St (SB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (EB)\r\nStop #46640 Union Ave NE & NE 12th St (SB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/105/S"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.365891,
           47.6247063
         ]
@@ -200,6 +200,26 @@
         "header": "Stop #19390 Elliott Ave W & W Mercer St (SB) closed from Mon Dec 7 to Fri Dec 18 9:00 AM to 3:00 PM daily due to construction.",
         "description": "Affected routes:\r\n24\r\n33\r\n\nGet on/off at:\r\nStop #19380 Elliott Ave W & W Roy St (SB)\r\nStop #19410 Elliott Ave W & W Harrison St (SB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/5400"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.383514,
+          47.5448914
+        ]
+      },
+      "properties": {
+        "alert_id": "1_100533",
+        "stop_id": "36380",
+        "stop_name": "SW Morgan St & 40th Ave SW",
+        "alert_type": "Stop Closure",
+        "status": "upcoming",
+        "header": "Stop #36380 SW Morgan St & 40th Ave SW (WB) closed from 9:00 AM to 3:00 PM on Wed Dec 16 due to construction.",
+        "description": "Affected routes:\r\n128\r\n\nGet on/off at:\r\nStop #36370 SW Morgan St & 38th Ave SW (WB)\r\nStop #19790 California Ave SW & Fauntleroy Way SW (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/6681"
       }
     },
     {
@@ -247,26 +267,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.313248,
-          47.7195091
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99929",
-        "stop_id": "35270",
-        "stop_name": "NE 125th St & 15th Ave NE",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Route 77 will be rerouted off Roosevelt Way NE between 1st Ave NE and 15th Ave NE from Fri Dec 11 at 10:00 PM to Mon Dec 14 at 5:00 AM due to construction.",
-        "description": "Affected stops:\r\nStop #35270 NE 125th St & 15th Ave NE (WB)\r\nStop #43036 N 125th St & 11th Ave NE (WB)\r\nStop #43034 Roosevelt Way NE & 8th Ave NE (WB)\r\nStop #43032 Roosevelt Way NE & 5th Ave NE (WB)\r\nStop #43029 NE 130th St & 1st Ave NE (EB)\r\nStop #43031 NE 130th St & 5th Ave NE (EB)\r\nStop #43033 Roosevelt Way NE & 8th Ave NE (EB)\r\nStop #35350 NE 125th St & Roosevelt Way NE (EB)\r\n\nFor Route 77 to Bitter Lake get on/off at:\r\nStop #35250 NE 125th St & 20th Ave NE (WB)\r\nStop #39250 15th Ave NE & NE 125th St (NB)\r\nStop #43028 N 130th St & 1st Ave NE (WB)\r\n\nFor Route 77 to University District get on/off at:\r\nStop #43027 N 130th St & Meridian Ave N (EB)\r\nThe temporary stop on 1st Ave NE, just north of NE 130th St (NB)\r\nStop #35380 NE 125th St & 15th Ave NE (EB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/77/S"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.325989,
           47.6418648
         ]
@@ -287,59 +287,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.137589,
-          47.6355629
+          -122.294243,
+          47.5130997
         ]
       },
       "properties": {
-        "alert_id": "1_100330",
-        "stop_id": "71323",
-        "stop_name": "152nd Ave NE & NE Shen St - Bay 2",
+        "alert_id": "1_100494",
+        "stop_id": "31620",
+        "stop_name": "East Marginal Way S & S Norfolk St",
         "alert_type": "Stop Closure",
         "status": "upcoming",
-        "header": "Stop #71323 152nd Ave NE & NE Shen St (NB) closed from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction.",
-        "description": "Affected routes:\r\n222\r\n223\r\n225\r\n\nGet on/off at:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/77474"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.137589,
-          47.6355629
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100330",
-        "stop_id": "71323",
-        "stop_name": "152nd Ave NE & NE Shen St - Bay 2",
-        "alert_type": "Stop Closure",
-        "status": "upcoming",
-        "header": "Stop #71323 152nd Ave NE & NE Shen St (NB) closed from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction.",
-        "description": "Affected routes:\r\n222\r\n223\r\n225\r\n\nGet on/off at:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/77474"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.137589,
-          47.6355629
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100330",
-        "stop_id": "71323",
-        "stop_name": "152nd Ave NE & NE Shen St - Bay 2",
-        "alert_type": "Stop Closure",
-        "status": "upcoming",
-        "header": "Stop #71323 152nd Ave NE & NE Shen St (NB) closed from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction.",
-        "description": "Affected routes:\r\n222\r\n223\r\n225\r\n\nGet on/off at:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/77474"
+        "header": "Stop #31620 East Marginal Way S & S Norfolk St (NB) closed from 8:00 AM to 3:00 PM on Tue Dec 15 due to construction.",
+        "description": "Affected routes:\r\n124\r\n\nGet on/off at:\r\nStop #31613 East Marginal Way S & S Boeing Acs (NB)\r\nStop #31630 East Marginal Way S & S 96th Pl (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/126"
       }
     },
     {
@@ -536,7 +496,7 @@
         "stop_id": "56810",
         "stop_name": "Jericho Ave NE & NE 3rd Pl",
         "alert_type": "Stop Closure",
-        "status": "upcoming",
+        "status": "ongoing",
         "header": "Stop #56810 Jericho Ave NE & NE 3rd Pl (SB) closed from Mon Dec 14 to Fri Dec 18 9:00 AM to 3:00 PM daily due to construction.",
         "description": "Affected routes:\r\n111\r\n\nFor Route 111 to South Bellevue Station get on/off at:\r\nThe temporary stop on Jericho Ave NE, just south of NE 2nd Ct (SB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/72571"
@@ -547,76 +507,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.136032,
-          47.6029015
+          -122.142479,
+          47.5969696
         ]
       },
       "properties": {
         "alert_id": "1_99881",
-        "stop_id": "68510",
-        "stop_name": "Lake Hills Blvd & 154th Ave SE",
+        "stop_id": "68630",
+        "stop_name": "148th Ave SE & SE 16th St",
         "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
-        "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.140152,
-          47.6004448
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99881",
-        "stop_id": "68650",
-        "stop_name": "Lake Hills Blvd & SE 12th Pl",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
-        "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.142807,
-          47.5981712
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99881",
-        "stop_id": "68540",
-        "stop_name": "148th Ave SE & Lake Hills Blvd",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
-        "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.140549,
-          47.6002808
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99881",
-        "stop_id": "68530",
-        "stop_name": "Lake Hills Blvd & SE 12th Pl",
-        "alert_type": "Route Change",
-        "status": "upcoming",
+        "status": "ongoing",
         "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
         "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
@@ -636,7 +536,7 @@
         "stop_id": "68640",
         "stop_name": "Lake Hills Blvd & 148th Ave SE",
         "alert_type": "Route Change",
-        "status": "upcoming",
+        "status": "ongoing",
         "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
         "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
@@ -647,16 +547,36 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.142479,
-          47.5969696
+          -122.142807,
+          47.5981712
         ]
       },
       "properties": {
         "alert_id": "1_99881",
-        "stop_id": "68630",
-        "stop_name": "148th Ave SE & SE 16th St",
+        "stop_id": "68540",
+        "stop_name": "148th Ave SE & Lake Hills Blvd",
         "alert_type": "Route Change",
-        "status": "upcoming",
+        "status": "ongoing",
+        "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
+        "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.140549,
+          47.6002808
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99881",
+        "stop_id": "68530",
+        "stop_name": "Lake Hills Blvd & SE 12th Pl",
+        "alert_type": "Route Change",
+        "status": "ongoing",
         "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
         "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
@@ -676,10 +596,90 @@
         "stop_id": "68670",
         "stop_name": "Lake Hills Blvd & 154th Ave SE",
         "alert_type": "Route Change",
-        "status": "upcoming",
+        "status": "ongoing",
         "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
         "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.136032,
+          47.6029015
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99881",
+        "stop_id": "68510",
+        "stop_name": "Lake Hills Blvd & 154th Ave SE",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
+        "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.140152,
+          47.6004448
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99881",
+        "stop_id": "68650",
+        "stop_name": "Lake Hills Blvd & SE 12th Pl",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Route 223 is rerouted off Lake Hills Blvd between SE 16th St and 156th Ave SE from Mon Dec 14 at 6:00 AM to Thu Dec 17 at 10:00 PM due to construction.",
+        "description": "Affected stops:\r\nStop #68510 Lake Hills Blvd & 154th Ave SE (WB)\r\nStop #68530 Lake Hills Blvd & SE 12th Pl (WB)\r\nStop #68540 148th Ave SE & Lake Hills Blvd (SB)\r\nStop #68630 148th Ave SE & SE 16th St (NB)\r\nStop #68640 Lake Hills Blvd & 148th Ave SE (EB)\r\nStop #68650 Lake Hills Blvd & SE 12th Pl (EB)\r\nStop #68670 Lake Hills Blvd & 154th Ave SE (EB)\r\n\nFor Route 223 to Eastgate P&R get on/off at:\r\nStop #68502 156th Ave SE & Lake Hills Blvd (SB)\r\nThe temporary stop on 156th Ave SE, just north of SE 8th St (SB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (WB)\r\nStop #68550 148th Ave SE & SE 16th St (SB)\r\n\nFor Route 223 to Downtown Redmond Station get on/off at:\r\nStop #68620 148th Ave SE & SE 22nd St (NB)\r\nThe temporary stop on SE 16th St, just east of 148th Ave SE (EB)\r\nStop #68680 156th Ave SE & Lake Hills Blvd (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/223/S"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.308136,
+          47.3909111
+        ]
+      },
+      "properties": {
+        "alert_id": "1_82885",
+        "stop_id": "48974",
+        "stop_name": "Kent Des Moines Rd & 20th Ave S",
+        "alert_type": "Stop Closure",
+        "status": "ongoing",
+        "header": "Route 156 will be rerouted off portions of Kent Des Moines Rd, S 240th St and 16th Ave S from Mon Feb 9 to Thu Dec 31 due to a road closure.",
+        "description": "Affected stops:\r\nStop #47275 S 240th St & 18th Pl S (WB)\r\nStop #47280 S 240th St & 16th Ave S (WB)\r\nStop #48972 16th Ave S & 17th Pl S (NB)\r\nStop #48974 Kent Des Moines Rd & 20th Ave S (EB)\r\nStop #50466 Kent Des Moines Rd & 20th Ave S (WB)\r\nStop #50468 16th Ave S & 17th Pl S (SB)\r\nStop #48920 S 240th St & 17th Ave S (EB)\r\nStop #48925 S 240th St & 18th Pl S (EB)\r\n\nFor Route 156 to Southcenter get on/off at:\r\nStop #47270 S 240th St & 21st Ave S (WB)\r\nThe temporary stop on 20th Ave S just south of Kent Des Moines Rd (NB)\r\n\nFor Route 156 to Highline CC get on/off at:\r\nThe temporary stop on 20th Ave S just south of Kent Des Moines Rd (SB)\r\nStop #48930 S 240th St & 21st Ave S (EB)\r\n",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/156/W"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.311691,
+          47.390789
+        ]
+      },
+      "properties": {
+        "alert_id": "1_82885",
+        "stop_id": "48972",
+        "stop_name": "16th Ave S & 17th Pl S",
+        "alert_type": "Stop Closure",
+        "status": "ongoing",
+        "header": "Route 156 will be rerouted off portions of Kent Des Moines Rd, S 240th St and 16th Ave S from Mon Feb 9 to Thu Dec 31 due to a road closure.",
+        "description": "Affected stops:\r\nStop #47275 S 240th St & 18th Pl S (WB)\r\nStop #47280 S 240th St & 16th Ave S (WB)\r\nStop #48972 16th Ave S & 17th Pl S (NB)\r\nStop #48974 Kent Des Moines Rd & 20th Ave S (EB)\r\nStop #50466 Kent Des Moines Rd & 20th Ave S (WB)\r\nStop #50468 16th Ave S & 17th Pl S (SB)\r\nStop #48920 S 240th St & 17th Ave S (EB)\r\nStop #48925 S 240th St & 18th Pl S (EB)\r\n\nFor Route 156 to Southcenter get on/off at:\r\nStop #47270 S 240th St & 21st Ave S (WB)\r\nThe temporary stop on 20th Ave S just south of Kent Des Moines Rd (NB)\r\n\nFor Route 156 to Highline CC get on/off at:\r\nThe temporary stop on 20th Ave S just south of Kent Des Moines Rd (SB)\r\nStop #48930 S 240th St & 21st Ave S (EB)\r\n",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/156/W"
       }
     },
     {
@@ -707,14 +707,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.310036,
-          47.3867302
+          -122.308464,
+          47.3910408
         ]
       },
       "properties": {
         "alert_id": "1_82885",
-        "stop_id": "47275",
-        "stop_name": "S 240th St & 18th Pl S",
+        "stop_id": "50466",
+        "stop_name": "Kent Des Moines Rd & 20th Ave S",
         "alert_type": "Stop Closure",
         "status": "ongoing",
         "header": "Route 156 will be rerouted off portions of Kent Des Moines Rd, S 240th St and 16th Ave S from Mon Feb 9 to Thu Dec 31 due to a road closure.",
@@ -767,26 +767,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.308136,
-          47.3909111
-        ]
-      },
-      "properties": {
-        "alert_id": "1_82885",
-        "stop_id": "48974",
-        "stop_name": "Kent Des Moines Rd & 20th Ave S",
-        "alert_type": "Stop Closure",
-        "status": "ongoing",
-        "header": "Route 156 will be rerouted off portions of Kent Des Moines Rd, S 240th St and 16th Ave S from Mon Feb 9 to Thu Dec 31 due to a road closure.",
-        "description": "Affected stops:\r\nStop #47275 S 240th St & 18th Pl S (WB)\r\nStop #47280 S 240th St & 16th Ave S (WB)\r\nStop #48972 16th Ave S & 17th Pl S (NB)\r\nStop #48974 Kent Des Moines Rd & 20th Ave S (EB)\r\nStop #50466 Kent Des Moines Rd & 20th Ave S (WB)\r\nStop #50468 16th Ave S & 17th Pl S (SB)\r\nStop #48920 S 240th St & 17th Ave S (EB)\r\nStop #48925 S 240th St & 18th Pl S (EB)\r\n\nFor Route 156 to Southcenter get on/off at:\r\nStop #47270 S 240th St & 21st Ave S (WB)\r\nThe temporary stop on 20th Ave S just south of Kent Des Moines Rd (NB)\r\n\nFor Route 156 to Highline CC get on/off at:\r\nThe temporary stop on 20th Ave S just south of Kent Des Moines Rd (SB)\r\nStop #48930 S 240th St & 21st Ave S (EB)\r\n",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/156/W"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.311783,
           47.3866272
         ]
@@ -807,34 +787,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.308464,
-          47.3910408
+          -122.310036,
+          47.3867302
         ]
       },
       "properties": {
         "alert_id": "1_82885",
-        "stop_id": "50466",
-        "stop_name": "Kent Des Moines Rd & 20th Ave S",
-        "alert_type": "Stop Closure",
-        "status": "ongoing",
-        "header": "Route 156 will be rerouted off portions of Kent Des Moines Rd, S 240th St and 16th Ave S from Mon Feb 9 to Thu Dec 31 due to a road closure.",
-        "description": "Affected stops:\r\nStop #47275 S 240th St & 18th Pl S (WB)\r\nStop #47280 S 240th St & 16th Ave S (WB)\r\nStop #48972 16th Ave S & 17th Pl S (NB)\r\nStop #48974 Kent Des Moines Rd & 20th Ave S (EB)\r\nStop #50466 Kent Des Moines Rd & 20th Ave S (WB)\r\nStop #50468 16th Ave S & 17th Pl S (SB)\r\nStop #48920 S 240th St & 17th Ave S (EB)\r\nStop #48925 S 240th St & 18th Pl S (EB)\r\n\nFor Route 156 to Southcenter get on/off at:\r\nStop #47270 S 240th St & 21st Ave S (WB)\r\nThe temporary stop on 20th Ave S just south of Kent Des Moines Rd (NB)\r\n\nFor Route 156 to Highline CC get on/off at:\r\nThe temporary stop on 20th Ave S just south of Kent Des Moines Rd (SB)\r\nStop #48930 S 240th St & 21st Ave S (EB)\r\n",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/156/W"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.311691,
-          47.390789
-        ]
-      },
-      "properties": {
-        "alert_id": "1_82885",
-        "stop_id": "48972",
-        "stop_name": "16th Ave S & 17th Pl S",
+        "stop_id": "47275",
+        "stop_name": "S 240th St & 18th Pl S",
         "alert_type": "Stop Closure",
         "status": "ongoing",
         "header": "Route 156 will be rerouted off portions of Kent Des Moines Rd, S 240th St and 16th Ave S from Mon Feb 9 to Thu Dec 31 due to a road closure.",
@@ -1007,26 +967,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.196152,
-          47.6155205
-        ]
-      },
-      "properties": {
-        "alert_id": "1_98309",
-        "stop_id": "68001",
-        "stop_name": "Bellevue Transit Center - Bay 11",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
-        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.195358,
           47.6155052
         ]
@@ -1035,26 +975,6 @@
         "alert_id": "1_98309",
         "stop_id": "68003",
         "stop_name": "Bellevue Transit Center - Bay 3",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
-        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.195724,
-          47.615509
-        ]
-      },
-      "properties": {
-        "alert_id": "1_98309",
-        "stop_id": "69021",
-        "stop_name": "Bellevue Transit Center - Bay 10",
         "alert_type": "Route Change",
         "status": "ongoing",
         "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
@@ -1127,6 +1047,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.196152,
+          47.6155205
+        ]
+      },
+      "properties": {
+        "alert_id": "1_98309",
+        "stop_id": "68001",
+        "stop_name": "Bellevue Transit Center - Bay 11",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
+        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.196152,
+          47.6155205
+        ]
+      },
+      "properties": {
+        "alert_id": "1_98309",
+        "stop_id": "68001",
+        "stop_name": "Bellevue Transit Center - Bay 11",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
+        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.195724,
           47.615509
         ]
@@ -1155,6 +1115,86 @@
         "alert_id": "1_98309",
         "stop_id": "69021",
         "stop_name": "Bellevue Transit Center - Bay 10",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
+        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.195358,
+          47.6155052
+        ]
+      },
+      "properties": {
+        "alert_id": "1_98309",
+        "stop_id": "68003",
+        "stop_name": "Bellevue Transit Center - Bay 3",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
+        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.195724,
+          47.615509
+        ]
+      },
+      "properties": {
+        "alert_id": "1_98309",
+        "stop_id": "69021",
+        "stop_name": "Bellevue Transit Center - Bay 10",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
+        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.195724,
+          47.615509
+        ]
+      },
+      "properties": {
+        "alert_id": "1_98309",
+        "stop_id": "69021",
+        "stop_name": "Bellevue Transit Center - Bay 10",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
+        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.195358,
+          47.6155052
+        ]
+      },
+      "properties": {
+        "alert_id": "1_98309",
+        "stop_id": "68003",
+        "stop_name": "Bellevue Transit Center - Bay 3",
         "alert_type": "Route Change",
         "status": "ongoing",
         "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
@@ -1195,86 +1235,6 @@
         "alert_id": "1_98309",
         "stop_id": "68003",
         "stop_name": "Bellevue Transit Center - Bay 3",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
-        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.196152,
-          47.6155205
-        ]
-      },
-      "properties": {
-        "alert_id": "1_98309",
-        "stop_id": "68001",
-        "stop_name": "Bellevue Transit Center - Bay 11",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
-        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.195358,
-          47.6155052
-        ]
-      },
-      "properties": {
-        "alert_id": "1_98309",
-        "stop_id": "68003",
-        "stop_name": "Bellevue Transit Center - Bay 3",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
-        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.195358,
-          47.6155052
-        ]
-      },
-      "properties": {
-        "alert_id": "1_98309",
-        "stop_id": "68003",
-        "stop_name": "Bellevue Transit Center - Bay 3",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
-        "description": "This is an update to the previous alert.\r\n\nAffected stops:\r\nStop #68001 Bellevue Transit Center - Bay 11 (WB)\r\nStop #69021 Bellevue Transit Center - Bay 10 (WB)\r\nStop #68003 Bellevue Transit Center - Bay 3 (EB)\r\n\nGet on/off at:\r\nFor Routes 226 to Bellevue TC, 250 to Bellevue TC, and RapidRide B Line to Downtown Redmond Station:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (SB)\r\n\nFor RapidRide B Line to Bellevue TC:\r\nThe temporary stop on 110th Ave NE, just north of NE 7th St (SB)\r\n\nFor Route 226 to South Bellevue Station, 250 to Bear Creek P&R:\r\nThe temporary stop on 110th Ave NE, just south of NE 6th St (NB)\r\n\nFor ST 547 to Redmond:\r\nStop #68004 Bellevue Transit Center - Bay 4 (EB)\r\n\nFor ST 547 to Downtown Seattle:\r\nStop #67655 Bellevue Transit Center - Bay 8 (WB)\r\n\nFor ST 566 to Redmond:\r\nStop #68007 Bellevue Transit Center - Bay 12 (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.195724,
-          47.615509
-        ]
-      },
-      "properties": {
-        "alert_id": "1_98309",
-        "stop_id": "69021",
-        "stop_name": "Bellevue Transit Center - Bay 10",
         "alert_type": "Route Change",
         "status": "ongoing",
         "header": "Routes 226, 250, RapidRide B Line, ST 547 and ST 566 will be rerouted around the Bellevue Transit Center from Fri Nov 20 through Fri Mar 19 due to construction.",
@@ -1367,19 +1327,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.199196,
-          47.6173592
+          -122.221382,
+          47.3216133
         ]
       },
       "properties": {
-        "alert_id": "1_98464",
-        "stop_id": "73049",
-        "stop_name": "NE 8th St & 106th Ave NE",
-        "alert_type": "Route Change",
+        "alert_id": "1_97011",
+        "stop_id": "57902",
+        "stop_name": "Auburn Way N & 15th St NE",
+        "alert_type": "Stop Relocation",
         "status": "ongoing",
-        "header": "Route 270 will be rerouted in downtown Bellevue from Fri Nov 27 through Thu Dec 24 due to the Snowflake Lane and holiday traffic.",
-        "description": "Affected stops:\r\nStop #73049 NE 8th St & 106th Ave NE (EB)\r\nStop #67610 NE 8th St & 108th Ave NE (WB)\r\n\nFor Route 270 to Bellevue TC get on/off at:\r\nStop #69010 Bellevue Way NE & NE 12th St (SB)\r\nStop #85630 Bellevue Transit Center - Bay 1 (SB)\r\n\nFor Route 270 to University District get on/off at:\r\nStop #68007 Bellevue Transit Center Bay 12 (NB)\r\nStop #85770 Bellevue Way NE & NE 10th St (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/270/E"
+        "header": "Stop #57902 Auburn Way N & 15th St NE (NB) relocated from Wed Oct 21 through Fri Jan 1 due to construction.",
+        "description": "Affected routes:\r\n160\r\n\nGet on/off at:\r\nThe temporary stop on Auburn Way N, just south of Harvey Rd (NB)\r\nStop #57899 Auburn Way N & 17th St NE (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/N"
       }
     },
     {
@@ -1407,39 +1367,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.221382,
-          47.3216133
+          -122.199196,
+          47.6173592
         ]
       },
       "properties": {
-        "alert_id": "1_97011",
-        "stop_id": "57902",
-        "stop_name": "Auburn Way N & 15th St NE",
-        "alert_type": "Stop Relocation",
+        "alert_id": "1_98464",
+        "stop_id": "73049",
+        "stop_name": "NE 8th St & 106th Ave NE",
+        "alert_type": "Route Change",
         "status": "ongoing",
-        "header": "Stop #57902 Auburn Way N & 15th St NE (NB) relocated from Wed Oct 21 through Fri Jan 1 due to construction.",
-        "description": "Affected routes:\r\n160\r\n\nGet on/off at:\r\nThe temporary stop on Auburn Way N, just south of Harvey Rd (NB)\r\nStop #57899 Auburn Way N & 17th St NE (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/N"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.22673,
-          47.3508339
-        ]
-      },
-      "properties": {
-        "alert_id": "1_95274",
-        "stop_id": "58230",
-        "stop_name": "Auburn Way N & 85th Ave S",
-        "alert_type": "Stop Closure",
-        "status": "ongoing",
-        "header": "Stop #58230 Auburn Way N & 85th Ave S (SB) and Stop #57940 Auburn Way N & 49th St NE (NB) closed from Mon Sep 21 through Fri Dec 18 due to construction.",
-        "description": "This is an update to the previous alert.\r\n\nAffected routes:\r\n160\r\n\nFor Route 160 to Auburn Station get on/off at:\r\nStop #58220 Auburn Way N & S 277th St (SB)\r\nStop #58240 Auburn Way N & 45th St NE (SB)\r\nThe temporary stop on Auburn Way N, just south of 42nd St NE (SB)\r\n\nFor Route 160 to Renton get on/off at:\r\nStop #57930 Auburn Way N & 45th St NE (NB)\r\nStop #57950 Auburn Way N & S 277th St (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/S/"
+        "header": "Route 270 will be rerouted in downtown Bellevue from Fri Nov 27 through Thu Dec 24 due to the Snowflake Lane and holiday traffic.",
+        "description": "Affected stops:\r\nStop #73049 NE 8th St & 106th Ave NE (EB)\r\nStop #67610 NE 8th St & 108th Ave NE (WB)\r\n\nFor Route 270 to Bellevue TC get on/off at:\r\nStop #69010 Bellevue Way NE & NE 12th St (SB)\r\nStop #85630 Bellevue Transit Center - Bay 1 (SB)\r\n\nFor Route 270 to University District get on/off at:\r\nStop #68007 Bellevue Transit Center Bay 12 (NB)\r\nStop #85770 Bellevue Way NE & NE 10th St (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/270/E"
       }
     },
     {
@@ -1455,6 +1395,26 @@
         "alert_id": "1_95274",
         "stop_id": "57940",
         "stop_name": "Auburn Way N & 49th St NE",
+        "alert_type": "Stop Closure",
+        "status": "ongoing",
+        "header": "Stop #58230 Auburn Way N & 85th Ave S (SB) and Stop #57940 Auburn Way N & 49th St NE (NB) closed from Mon Sep 21 through Fri Dec 18 due to construction.",
+        "description": "This is an update to the previous alert.\r\n\nAffected routes:\r\n160\r\n\nFor Route 160 to Auburn Station get on/off at:\r\nStop #58220 Auburn Way N & S 277th St (SB)\r\nStop #58240 Auburn Way N & 45th St NE (SB)\r\nThe temporary stop on Auburn Way N, just south of 42nd St NE (SB)\r\n\nFor Route 160 to Renton get on/off at:\r\nStop #57930 Auburn Way N & 45th St NE (NB)\r\nStop #57950 Auburn Way N & S 277th St (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/S/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.22673,
+          47.3508339
+        ]
+      },
+      "properties": {
+        "alert_id": "1_95274",
+        "stop_id": "58230",
+        "stop_name": "Auburn Way N & 85th Ave S",
         "alert_type": "Stop Closure",
         "status": "ongoing",
         "header": "Stop #58230 Auburn Way N & 85th Ave S (SB) and Stop #57940 Auburn Way N & 49th St NE (NB) closed from Mon Sep 21 through Fri Dec 18 due to construction.",
@@ -1647,26 +1607,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.285156,
-          47.6018524
-        ]
-      },
-      "properties": {
-        "alert_id": "1_95109",
-        "stop_id": "27240",
-        "stop_name": "Lakeside Ave S & Lake Washington Blvd",
-        "alert_type": "Stop Closure",
-        "status": "ongoing",
-        "header": "Stop #27240 Lakeside Ave S & Lake Washington Blvd (NB) closed from Sat Sep 19 at 9:00 AM to Thu Dec 31 at 11:00 PM due to construction.",
-        "description": "Affected routes:\r\n27\r\n\nGet on/off at:\r\nStop #27230 Lakeside Ave S & S Leschi Pl (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/6083"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.202499,
           47.3744164
         ]
@@ -1680,6 +1620,26 @@
         "header": "Stop #57409 104th Ave SE & SE 253rd Pl (SB) closed through Fri Feb 5 due to construction.",
         "description": "This is an update to the previous alert.\r\n\nAffected routes:\r\n160\r\n\nFor Route 160 to Auburn Station get on/off at:\r\nFrom now through Dec 10:\r\nThe temporary stop on 104th Ave SE, just south of the closed stop (SB)\r\nStop #62198 SE 256th St & 101st Ave SE (WB)\r\n\nFrom Dec 11 through Feb 5:\r\nStop #57407 104th Ave SE & SE 248th St (SB)\r\nStop #62198 SE 256th St & 101st Ave SE (WB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/8223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.285156,
+          47.6018524
+        ]
+      },
+      "properties": {
+        "alert_id": "1_95109",
+        "stop_id": "27240",
+        "stop_name": "Lakeside Ave S & Lake Washington Blvd",
+        "alert_type": "Stop Closure",
+        "status": "ongoing",
+        "header": "Stop #27240 Lakeside Ave S & Lake Washington Blvd (NB) closed from Sat Sep 19 at 9:00 AM to Thu Dec 31 at 11:00 PM due to construction.",
+        "description": "Affected routes:\r\n27\r\n\nGet on/off at:\r\nStop #27230 Lakeside Ave S & S Leschi Pl (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/6083"
       }
     },
     {
@@ -1720,6 +1680,46 @@
         "header": "Stop #64610 SE Newport Way & 172nd Ave SE (WB) relocated until further notice.",
         "description": "Affected routes:\r\n203\r\n\nGet on/off at:\r\nThe temporary stop on SE Newport Way, just east of the closed zone (WB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/8476"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.202499,
+          47.3744164
+        ]
+      },
+      "properties": {
+        "alert_id": "1_96954",
+        "stop_id": "57409",
+        "stop_name": "104th Ave SE & SE 253rd Pl",
+        "alert_type": "Stop Relocation",
+        "status": "ongoing",
+        "header": " Stop #57159 104th Ave SE & SE 253rd Pl (NB) relocated from Wed Oct 21 through Fri Jan 1 due to construction.",
+        "description": "Affected routes:\r\n160\r\n\nFor Route 160 to Renton get on/off at:\r\nThe temporary stop on 104th Ave SE, just north of SE 256th St (NB)\r\nStop #57156 104th Ave SE & SE 248th St (NB)\r\n\n\r\n*This is an update to the prewvious alert.",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/N/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.202293,
+          47.3742104
+        ]
+      },
+      "properties": {
+        "alert_id": "1_96954",
+        "stop_id": "57159",
+        "stop_name": "104th Ave SE & SE 253rd Pl",
+        "alert_type": "Stop Relocation",
+        "status": "ongoing",
+        "header": " Stop #57159 104th Ave SE & SE 253rd Pl (NB) relocated from Wed Oct 21 through Fri Jan 1 due to construction.",
+        "description": "Affected routes:\r\n160\r\n\nFor Route 160 to Renton get on/off at:\r\nThe temporary stop on 104th Ave SE, just north of SE 256th St (NB)\r\nStop #57156 104th Ave SE & SE 248th St (NB)\r\n\n\r\n*This is an update to the prewvious alert.",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/N/"
       }
     },
     {
@@ -1787,39 +1787,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.202499,
-          47.3744164
+          -122.246307,
+          47.3813095
         ]
       },
       "properties": {
-        "alert_id": "1_96954",
-        "stop_id": "57409",
-        "stop_name": "104th Ave SE & SE 253rd Pl",
-        "alert_type": "Stop Relocation",
+        "alert_id": "1_96911",
+        "stop_id": "57188",
+        "stop_name": "W Meeker St & Washington Ave S",
+        "alert_type": "Route Change",
         "status": "ongoing",
-        "header": " Stop #57159 104th Ave SE & SE 253rd Pl (NB) relocated from Wed Oct 21 through Fri Jan 1 due to construction.",
-        "description": "Affected routes:\r\n160\r\n\nFor Route 160 to Renton get on/off at:\r\nThe temporary stop on 104th Ave SE, just north of SE 256th St (NB)\r\nStop #57156 104th Ave SE & SE 248th St (NB)\r\n\n\r\n*This is an update to the prewvious alert.",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/N/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.202293,
-          47.3742104
-        ]
-      },
-      "properties": {
-        "alert_id": "1_96954",
-        "stop_id": "57159",
-        "stop_name": "104th Ave SE & SE 253rd Pl",
-        "alert_type": "Stop Relocation",
-        "status": "ongoing",
-        "header": " Stop #57159 104th Ave SE & SE 253rd Pl (NB) relocated from Wed Oct 21 through Fri Jan 1 due to construction.",
-        "description": "Affected routes:\r\n160\r\n\nFor Route 160 to Renton get on/off at:\r\nThe temporary stop on 104th Ave SE, just north of SE 256th St (NB)\r\nStop #57156 104th Ave SE & SE 248th St (NB)\r\n\n\r\n*This is an update to the prewvious alert.",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/N/"
+        "header": "Route 164 to is rerouted off portions of W Smith St and W Meeker St between 4th Ave N and Washington Ave N until Fri Dec 24 due to construction.",
+        "description": "Affected stops:\r\nStop #57188 W Meeker St & Washington Ave S (EB)\r\nStop #57187 W Smith St & 4th Ave N (WB)\r\nStop #79215 W Smith St & 6th Ave N (WB)\r\n\nGet on/off at:\r\n\nFor Route 164 to Kent Des Moines Station:\r\nStop #57459 Kent Sounder Station - Bay 9 (SB)\r\nStop #79248 4th Ave N & W Smith St (NB)\r\nStop #59773 W James St & Lincoln Ave N (WB)\r\nStop #50755 W Meeker St & Washington Ave N (WB)\r\n\nFor Route 164 to Green River College:\r\nStop #50741 W Meeker St & Washington Ave N (EB)\r\nThe temporary stop on Washington Ave N, just south of W Harrison St (NB)\r\nStop #79243 W James St & Washington Ave N (EB)\r\nStop #79226 W Smith St & 6th Ave N (EB)\r\n",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/164/W/"
       }
     },
     {
@@ -1867,26 +1847,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.246307,
-          47.3813095
-        ]
-      },
-      "properties": {
-        "alert_id": "1_96911",
-        "stop_id": "57188",
-        "stop_name": "W Meeker St & Washington Ave S",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Route 164 to is rerouted off portions of W Smith St and W Meeker St between 4th Ave N and Washington Ave N until Fri Dec 24 due to construction.",
-        "description": "Affected stops:\r\nStop #57188 W Meeker St & Washington Ave S (EB)\r\nStop #57187 W Smith St & 4th Ave N (WB)\r\nStop #79215 W Smith St & 6th Ave N (WB)\r\n\nGet on/off at:\r\n\nFor Route 164 to Kent Des Moines Station:\r\nStop #57459 Kent Sounder Station - Bay 9 (SB)\r\nStop #79248 4th Ave N & W Smith St (NB)\r\nStop #59773 W James St & Lincoln Ave N (WB)\r\nStop #50755 W Meeker St & Washington Ave N (WB)\r\n\nFor Route 164 to Green River College:\r\nStop #50741 W Meeker St & Washington Ave N (EB)\r\nThe temporary stop on Washington Ave N, just south of W Harrison St (NB)\r\nStop #79243 W James St & Washington Ave N (EB)\r\nStop #79226 W Smith St & 6th Ave N (EB)\r\n",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/164/W/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -121.786354,
           47.498745
         ]
@@ -1908,33 +1868,13 @@
         "type": "Point",
         "coordinates": [
           -122.168922,
-          47.5030823
+          47.5029449
         ]
       },
       "properties": {
         "alert_id": "1_99588",
-        "stop_id": "45120",
+        "stop_id": "46620",
         "stop_name": "NE 12th St & Redmond Ave NE",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "Route 240 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
-        "description": "Affected stops:\r\nStop #46600 NE 12th St & Lynnwood Ave NE (EB)\r\nStop #46610 NE 12th St & Pierce Pl NE (EB)\r\nStop #46620 NE 12th St & Redmond Ave NE (EB)\r\nStop #46630 NE 12th St & NE 11th Pl (EB)\r\nStop #45101 Union Ave NE & NE 12th St (SB)\r\nStop #45110 NE 12th St & NE 11th Pl (WB)\r\nStop #45120 NE 12th St & Redmond Ave NE (WB)\r\nStop #45130 NE 12th St & Olympia Ave NE (WB)\r\nStop #45140 NE 12th St & Lynnwood Ave NE (WB)\r\n\nFor Route 240 to Bellevue TC get on/off at:\r\nStop #46565 Sunset Blvd NE & NE 10th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (EB)\r\nStop #40093 NE Sunset Blvd & Union Ave NE (EB)\r\n\nFor Route 240 to Renton get on/off at:\r\nStop #40125 NE Sunset Blvd & Duvall Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (WB)\r\nStop #45145 Sunset Blvd NE & Kirkland Ave NE (WB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/240/N"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.172844,
-          47.5029984
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99588",
-        "stop_id": "46610",
-        "stop_name": "NE 12th St & Pierce Pl NE",
         "alert_type": "Route Change",
         "status": "ongoing",
         "header": "Route 240 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
@@ -1967,13 +1907,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.16626,
-          47.5030594
+          -122.165833,
+          47.5029106
         ]
       },
       "properties": {
         "alert_id": "1_99588",
-        "stop_id": "45110",
+        "stop_id": "46630",
         "stop_name": "NE 12th St & NE 11th Pl",
         "alert_type": "Route Change",
         "status": "ongoing",
@@ -1988,12 +1928,12 @@
         "type": "Point",
         "coordinates": [
           -122.168922,
-          47.5029449
+          47.5030823
         ]
       },
       "properties": {
         "alert_id": "1_99588",
-        "stop_id": "46620",
+        "stop_id": "45120",
         "stop_name": "NE 12th St & Redmond Ave NE",
         "alert_type": "Route Change",
         "status": "ongoing",
@@ -2047,13 +1987,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.165833,
-          47.5029106
+          -122.16626,
+          47.5030594
         ]
       },
       "properties": {
         "alert_id": "1_99588",
-        "stop_id": "46630",
+        "stop_id": "45110",
         "stop_name": "NE 12th St & NE 11th Pl",
         "alert_type": "Route Change",
         "status": "ongoing",
@@ -2087,159 +2027,159 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.246307,
-          47.3813095
+          -122.172844,
+          47.5029984
         ]
       },
       "properties": {
-        "alert_id": "1_93880",
-        "stop_id": "57188",
-        "stop_name": "W Meeker St & Washington Ave S",
-        "alert_type": "Stop Relocation",
-        "status": "ongoing",
-        "header": "Stop #57188 W Meeker St & Washington Ave S (EB) relocated from Sat Aug 29 through Fri Apr 23, 2027 due to permanent bus stop closure.",
-        "description": "Affected routes:\r\n164\r\nDART 914\r\n\nGet on/off at:\r\nFor Route 164 to Green River College:\r\nStop #50741 W Meeker St & Washington Ave S (EB)\r\nStop #79226 W Smith St & 6th Ave N (EB)\r\n\nFor Dart 914 to East Hill / SE Kent:\r\nStop #50741 W Meeker St & Washington Ave S (EB)\r\nStop #57189 W Meeker St & 6th Ave S (EB)\r\n",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/9326"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.246307,
-          47.3813095
-        ]
-      },
-      "properties": {
-        "alert_id": "1_93880",
-        "stop_id": "57188",
-        "stop_name": "W Meeker St & Washington Ave S",
-        "alert_type": "Stop Relocation",
-        "status": "ongoing",
-        "header": "Stop #57188 W Meeker St & Washington Ave S (EB) relocated from Sat Aug 29 through Fri Apr 23, 2027 due to permanent bus stop closure.",
-        "description": "Affected routes:\r\n164\r\nDART 914\r\n\nGet on/off at:\r\nFor Route 164 to Green River College:\r\nStop #50741 W Meeker St & Washington Ave S (EB)\r\nStop #79226 W Smith St & 6th Ave N (EB)\r\n\nFor Dart 914 to East Hill / SE Kent:\r\nStop #50741 W Meeker St & Washington Ave S (EB)\r\nStop #57189 W Meeker St & 6th Ave S (EB)\r\n",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/9326"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.296936,
-          47.7338562
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99661",
-        "stop_id": "82120",
-        "stop_name": "NE 145th St & 30th Ave NE",
-        "alert_type": "Stop Closure",
-        "status": "upcoming",
-        "header": "Stop #82120 NE 145th St & 30th Ave NE (WB) closed beginning Tue Dec 15 until further notice due to construction.",
-        "description": "Affected routes:\r\n65\r\n72\r\n\nGet on/off at:\r\nFor Route 65 to Shoreline South 148th St Station:\r\nThe temporary stop on 30th Ave NE, just south of NE 145th St (NB)\r\n\nFor Route 72 and ST 522 to Shoreline South 148th St Station:\r\nStop #82130 NE 145th St & 27th Ave NE (WB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4026"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.296936,
-          47.7338562
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99661",
-        "stop_id": "82120",
-        "stop_name": "NE 145th St & 30th Ave NE",
-        "alert_type": "Stop Closure",
-        "status": "upcoming",
-        "header": "Stop #82120 NE 145th St & 30th Ave NE (WB) closed beginning Tue Dec 15 until further notice due to construction.",
-        "description": "Affected routes:\r\n65\r\n72\r\n\nGet on/off at:\r\nFor Route 65 to Shoreline South 148th St Station:\r\nThe temporary stop on 30th Ave NE, just south of NE 145th St (NB)\r\n\nFor Route 72 and ST 522 to Shoreline South 148th St Station:\r\nStop #82130 NE 145th St & 27th Ave NE (WB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4026"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.1959,
-          47.7622452
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99580",
-        "stop_id": "76224",
-        "stop_name": "Beardslee Blvd & 108th Ave NE",
-        "alert_type": "Stop Closure",
-        "status": "ongoing",
-        "header": "Stop #76224 Beardslee Blvd & 108th Ave NE (EB) closed beginning Mon Nov 30 until further notice due to construction.",
-        "description": "Affected routes:\r\n230\r\n239\r\n331\r\n\nFor Routes 230 to Bothell, 239 and 331 to UW Bothell/Cascadia College get on/off at:\r\nThe temporary stop on Beardslee Blvd, just west of NE 185th St (EB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4846"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.1959,
-          47.7622452
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99580",
-        "stop_id": "76224",
-        "stop_name": "Beardslee Blvd & 108th Ave NE",
-        "alert_type": "Stop Closure",
-        "status": "ongoing",
-        "header": "Stop #76224 Beardslee Blvd & 108th Ave NE (EB) closed beginning Mon Nov 30 until further notice due to construction.",
-        "description": "Affected routes:\r\n230\r\n239\r\n331\r\n\nFor Routes 230 to Bothell, 239 and 331 to UW Bothell/Cascadia College get on/off at:\r\nThe temporary stop on Beardslee Blvd, just west of NE 185th St (EB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4846"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.1959,
-          47.7622452
-        ]
-      },
-      "properties": {
-        "alert_id": "1_99580",
-        "stop_id": "76224",
-        "stop_name": "Beardslee Blvd & 108th Ave NE",
-        "alert_type": "Stop Closure",
-        "status": "ongoing",
-        "header": "Stop #76224 Beardslee Blvd & 108th Ave NE (EB) closed beginning Mon Nov 30 until further notice due to construction.",
-        "description": "Affected routes:\r\n230\r\n239\r\n331\r\n\nFor Routes 230 to Bothell, 239 and 331 to UW Bothell/Cascadia College get on/off at:\r\nThe temporary stop on Beardslee Blvd, just west of NE 185th St (EB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4846"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.187675,
-          47.7412949
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100567",
-        "stop_id": "82700",
-        "stop_name": "I-405 & Juanita Woodinville Way NE",
+        "alert_id": "1_99588",
+        "stop_id": "46610",
+        "stop_name": "NE 12th St & Pierce Pl NE",
         "alert_type": "Route Change",
         "status": "ongoing",
-        "header": "Route 239 to Kirkland TC will be rerouted off I-405 on-ramp between Juanita Woodinville Way NE and NE 160th St from Sun Dec 13 to Mon Dec 14 10:00 PM to 4:00 AM due to construction.",
-        "description": "Affected stops:\r\nStop #82700 I-405 & Juanita Woodinville Way NE (SB)\r\n\nGet on/off at:\r\nStop #99747 Juanita Woodinville Way NE & NE 160th St (SB)\r\nStop #81402 NE 160th St & 119th Ave NE (EB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/239/S"
+        "header": "Route 240 will be rerouted off NE 12th St between NE Sunset Blvd and Union Ave NE beginning Tue Dec 1 until further notice due to construction.",
+        "description": "Affected stops:\r\nStop #46600 NE 12th St & Lynnwood Ave NE (EB)\r\nStop #46610 NE 12th St & Pierce Pl NE (EB)\r\nStop #46620 NE 12th St & Redmond Ave NE (EB)\r\nStop #46630 NE 12th St & NE 11th Pl (EB)\r\nStop #45101 Union Ave NE & NE 12th St (SB)\r\nStop #45110 NE 12th St & NE 11th Pl (WB)\r\nStop #45120 NE 12th St & Redmond Ave NE (WB)\r\nStop #45130 NE 12th St & Olympia Ave NE (WB)\r\nStop #45140 NE 12th St & Lynnwood Ave NE (WB)\r\n\nFor Route 240 to Bellevue TC get on/off at:\r\nStop #46565 Sunset Blvd NE & NE 10th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (EB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (EB)\r\nStop #40093 NE Sunset Blvd & Union Ave NE (EB)\r\n\nFor Route 240 to Renton get on/off at:\r\nStop #40125 NE Sunset Blvd & Duvall Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just west of Union Ave NE (WB)\r\nThe temporary stop on NE Sunset Blvd, just north of NE 12th St (WB)\r\nStop #45145 Sunset Blvd NE & Kirkland Ave NE (WB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/240/N"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.246307,
+          47.3813095
+        ]
+      },
+      "properties": {
+        "alert_id": "1_93880",
+        "stop_id": "57188",
+        "stop_name": "W Meeker St & Washington Ave S",
+        "alert_type": "Stop Relocation",
+        "status": "ongoing",
+        "header": "Stop #57188 W Meeker St & Washington Ave S (EB) relocated from Sat Aug 29 through Fri Apr 23, 2027 due to permanent bus stop closure.",
+        "description": "Affected routes:\r\n164\r\nDART 914\r\n\nGet on/off at:\r\nFor Route 164 to Green River College:\r\nStop #50741 W Meeker St & Washington Ave S (EB)\r\nStop #79226 W Smith St & 6th Ave N (EB)\r\n\nFor Dart 914 to East Hill / SE Kent:\r\nStop #50741 W Meeker St & Washington Ave S (EB)\r\nStop #57189 W Meeker St & 6th Ave S (EB)\r\n",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/9326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.246307,
+          47.3813095
+        ]
+      },
+      "properties": {
+        "alert_id": "1_93880",
+        "stop_id": "57188",
+        "stop_name": "W Meeker St & Washington Ave S",
+        "alert_type": "Stop Relocation",
+        "status": "ongoing",
+        "header": "Stop #57188 W Meeker St & Washington Ave S (EB) relocated from Sat Aug 29 through Fri Apr 23, 2027 due to permanent bus stop closure.",
+        "description": "Affected routes:\r\n164\r\nDART 914\r\n\nGet on/off at:\r\nFor Route 164 to Green River College:\r\nStop #50741 W Meeker St & Washington Ave S (EB)\r\nStop #79226 W Smith St & 6th Ave N (EB)\r\n\nFor Dart 914 to East Hill / SE Kent:\r\nStop #50741 W Meeker St & Washington Ave S (EB)\r\nStop #57189 W Meeker St & 6th Ave S (EB)\r\n",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/9326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.296936,
+          47.7338562
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99661",
+        "stop_id": "82120",
+        "stop_name": "NE 145th St & 30th Ave NE",
+        "alert_type": "Stop Closure",
+        "status": "upcoming",
+        "header": "Stop #82120 NE 145th St & 30th Ave NE (WB) closed beginning Tue Dec 15 until further notice due to construction.",
+        "description": "Affected routes:\r\n65\r\n72\r\n\nGet on/off at:\r\nFor Route 65 to Shoreline South 148th St Station:\r\nThe temporary stop on 30th Ave NE, just south of NE 145th St (NB)\r\n\nFor Route 72 and ST 522 to Shoreline South 148th St Station:\r\nStop #82130 NE 145th St & 27th Ave NE (WB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.296936,
+          47.7338562
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99661",
+        "stop_id": "82120",
+        "stop_name": "NE 145th St & 30th Ave NE",
+        "alert_type": "Stop Closure",
+        "status": "upcoming",
+        "header": "Stop #82120 NE 145th St & 30th Ave NE (WB) closed beginning Tue Dec 15 until further notice due to construction.",
+        "description": "Affected routes:\r\n65\r\n72\r\n\nGet on/off at:\r\nFor Route 65 to Shoreline South 148th St Station:\r\nThe temporary stop on 30th Ave NE, just south of NE 145th St (NB)\r\n\nFor Route 72 and ST 522 to Shoreline South 148th St Station:\r\nStop #82130 NE 145th St & 27th Ave NE (WB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4026"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1959,
+          47.7622452
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99580",
+        "stop_id": "76224",
+        "stop_name": "Beardslee Blvd & 108th Ave NE",
+        "alert_type": "Stop Closure",
+        "status": "ongoing",
+        "header": "Stop #76224 Beardslee Blvd & 108th Ave NE (EB) closed beginning Mon Nov 30 until further notice due to construction.",
+        "description": "Affected routes:\r\n230\r\n239\r\n331\r\n\nFor Routes 230 to Bothell, 239 and 331 to UW Bothell/Cascadia College get on/off at:\r\nThe temporary stop on Beardslee Blvd, just west of NE 185th St (EB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4846"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1959,
+          47.7622452
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99580",
+        "stop_id": "76224",
+        "stop_name": "Beardslee Blvd & 108th Ave NE",
+        "alert_type": "Stop Closure",
+        "status": "ongoing",
+        "header": "Stop #76224 Beardslee Blvd & 108th Ave NE (EB) closed beginning Mon Nov 30 until further notice due to construction.",
+        "description": "Affected routes:\r\n230\r\n239\r\n331\r\n\nFor Routes 230 to Bothell, 239 and 331 to UW Bothell/Cascadia College get on/off at:\r\nThe temporary stop on Beardslee Blvd, just west of NE 185th St (EB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4846"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1959,
+          47.7622452
+        ]
+      },
+      "properties": {
+        "alert_id": "1_99580",
+        "stop_id": "76224",
+        "stop_name": "Beardslee Blvd & 108th Ave NE",
+        "alert_type": "Stop Closure",
+        "status": "ongoing",
+        "header": "Stop #76224 Beardslee Blvd & 108th Ave NE (EB) closed beginning Mon Nov 30 until further notice due to construction.",
+        "description": "Affected routes:\r\n230\r\n239\r\n331\r\n\nFor Routes 230 to Bothell, 239 and 331 to UW Bothell/Cascadia College get on/off at:\r\nThe temporary stop on Beardslee Blvd, just west of NE 185th St (EB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/4846"
       }
     },
     {
@@ -2320,26 +2260,6 @@
         "header": "Stop #25202 NE 45th St & University Village (WB) relocated from Thu Jun 4 through Fri Mar 27, 2027 due to construction.",
         "description": "Affected routes:\r\n31\r\n32\r\n45\r\n67\r\n\nGet on/off at:\r\nThe temporary stop on NE 45th St just east of the University Village main driveway (WB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/75083"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.211708,
-          47.4509659
-        ]
-      },
-      "properties": {
-        "alert_id": "1_95978",
-        "stop_id": "59951",
-        "stop_name": "Talbot Rd S & S 32nd St",
-        "alert_type": "Stop Relocation",
-        "status": "ongoing",
-        "header": "Stop #59951 Talbot Rd S & S 32nd St (SB) and Stop #60359 Talbot Rd S & S 32nd St (NB) relocated through Sun Jan 10 due to bus stop maintenance work.",
-        "description": "Affected routes:\r\n160\r\n\nFor Route 160 to Auburn Station get on/off at:\r\nThe temporary stop on Talbot Rd S just north of the closed stop (SB)\r\n\nFor Route 160 to Renton get on/off at:\r\nThe temporary stop on Talbot Rd S just south of the closed stop (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/S/"
       }
     },
     {
@@ -2354,6 +2274,26 @@
       "properties": {
         "alert_id": "1_95978",
         "stop_id": "60359",
+        "stop_name": "Talbot Rd S & S 32nd St",
+        "alert_type": "Stop Relocation",
+        "status": "ongoing",
+        "header": "Stop #59951 Talbot Rd S & S 32nd St (SB) and Stop #60359 Talbot Rd S & S 32nd St (NB) relocated through Sun Jan 10 due to bus stop maintenance work.",
+        "description": "Affected routes:\r\n160\r\n\nFor Route 160 to Auburn Station get on/off at:\r\nThe temporary stop on Talbot Rd S just north of the closed stop (SB)\r\n\nFor Route 160 to Renton get on/off at:\r\nThe temporary stop on Talbot Rd S just south of the closed stop (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/160/S/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.211708,
+          47.4509659
+        ]
+      },
+      "properties": {
+        "alert_id": "1_95978",
+        "stop_id": "59951",
         "stop_name": "Talbot Rd S & S 32nd St",
         "alert_type": "Stop Relocation",
         "status": "ongoing",
@@ -2567,346 +2507,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.136368,
-          47.6379967
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66874",
-        "stop_name": "152nd Ave NE & NE 36th St",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.133232,
-          47.6382217
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66871",
-        "stop_name": "NE 31st St & 156th Ave NE",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.137779,
-          47.6366844
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "55566",
-        "stop_name": "152nd Ave NE & Da Vinci Ave NE - Bay 1",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.136368,
-          47.6379967
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66874",
-        "stop_name": "152nd Ave NE & NE 36th St",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.137589,
-          47.6355629
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "71323",
-        "stop_name": "152nd Ave NE & NE Shen St - Bay 2",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.137589,
-          47.6355629
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "71323",
-        "stop_name": "152nd Ave NE & NE Shen St - Bay 2",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.136368,
-          47.6379967
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66874",
-        "stop_name": "152nd Ave NE & NE 36th St",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.136108,
-          47.6379967
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66875",
-        "stop_name": "152nd Ave NE & NE 31st St",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.136108,
-          47.6379967
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66875",
-        "stop_name": "152nd Ave NE & NE 31st St",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.136108,
-          47.6379967
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66875",
-        "stop_name": "152nd Ave NE & NE 31st St",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.137589,
-          47.6355629
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "71323",
-        "stop_name": "152nd Ave NE & NE Shen St - Bay 2",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.133232,
-          47.6382217
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66871",
-        "stop_name": "NE 31st St & 156th Ave NE",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.137779,
-          47.6366844
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "55566",
-        "stop_name": "152nd Ave NE & Da Vinci Ave NE - Bay 1",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.137779,
-          47.6366844
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "55566",
-        "stop_name": "152nd Ave NE & Da Vinci Ave NE - Bay 1",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.133232,
-          47.6382217
-        ]
-      },
-      "properties": {
-        "alert_id": "1_100442",
-        "stop_id": "66871",
-        "stop_name": "NE 31st St & 156th Ave NE",
-        "alert_type": "Route Change",
-        "status": "upcoming",
-        "header": "Routes 222, 223 and 225 will be rerouted off 152nd Ave NE between NE 31st St and NE Turing St from 7:00 AM to 5:00 PM on Mon Dec 14 due to construction. ",
-        "description": "Affected stops:\r\nStop #71323 152nd Ave NE & NE Shen St (NB)\r\nStop #66875 152nd Ave NE & NE 31st St (NB)\r\nStop #66871 NE 31st St & 156th Ave NE (WB)\r\nStop #66874 152nd Ave NE & NE 36th St (SB)\r\nStop #55566 152nd Ave NE & Da Vinci Ave NE - Bay 1 (SB)\r\n\nGet on/off at:\r\nFor Route 222 to Redmond Technology Station:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68411 156th Ave NE & NE 33rd St (NB)\r\n\nFor Route 222 to Cottage Lake:\r\nStop #68415 156th Ave NE & NE 33rd St (SB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Routes 223 to Downtown Redmond Station and 225 to Kenmore P&R:\r\nStop #71326 152nd Ave NE & Overlake P&R (NB)\r\nStop #68394 NE 36th St & 150th Ave NE (WB)\r\n\nFor Route 223 to Eastgate P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71331 Overlake P&R (SB)\r\n\nFor Route 225 to Overlake P&R:\r\nStop #68409 NE 36th St & 150th Ave NE (EB)\r\nStop #71328 Overlake P&R (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/tripplanning"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.307777,
-          47.4958572
-        ]
-      },
-      "properties": {
-        "alert_id": "1_95697",
-        "stop_id": "49550",
-        "stop_name": "S 120th St & Roseberg Ave S",
-        "alert_type": "Stop Relocation",
-        "status": "ongoing",
-        "header": "Stop #49550 S 120th St & Roseberg Ave S (WB) relocated from Wed Sep 30 to Fri Jul 30, 2027 7:00 AM to 3:00 PM daily due to construction.",
-        "description": "Affected routes:\r\n128\r\n132\r\n\nGet on/off at:\r\nStop #49540 S 120th St & 22nd Ave S (WB)\r\nThe temporary stop on S 120th St, just west of the closed stop (WB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/3675"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.307777,
-          47.4958572
-        ]
-      },
-      "properties": {
-        "alert_id": "1_95697",
-        "stop_id": "49550",
-        "stop_name": "S 120th St & Roseberg Ave S",
-        "alert_type": "Stop Relocation",
-        "status": "ongoing",
-        "header": "Stop #49550 S 120th St & Roseberg Ave S (WB) relocated from Wed Sep 30 to Fri Jul 30, 2027 7:00 AM to 3:00 PM daily due to construction.",
-        "description": "Affected routes:\r\n128\r\n132\r\n\nGet on/off at:\r\nStop #49540 S 120th St & 22nd Ave S (WB)\r\nThe temporary stop on S 120th St, just west of the closed stop (WB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/3675"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.20163,
           47.7619629
         ]
@@ -2976,7 +2576,7 @@
         "stop_id": "82700",
         "stop_name": "I-405 & Juanita Woodinville Way NE",
         "alert_type": "Route Change",
-        "status": "upcoming",
+        "status": "ongoing",
         "header": "Route 239 to Kirkland TC will be rerouted off I-405 on-ramp between Juanita Woodinville Way NE and NE 160th St from Mon Dec 14 at 10:00 PM to Tue Dec 15 at 4:00 AM due to construction.",
         "description": "Affected stops:\r\nStop #82700 I-405 & Juanita Woodinville Way NE (SB)\r\n\nGet on/off at:\r\nStop #99747 Juanita Woodinville Way NE & NE 160th St (SB)\r\nStop #81402 NE 160th St & 119th Ave NE (EB)",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/239/S"
@@ -2996,7 +2596,7 @@
         "stop_id": "85532",
         "stop_name": "Federal Way Downtown Station - Bay 2",
         "alert_type": "Stop Closure",
-        "status": "upcoming",
+        "status": "ongoing",
         "header": "Stop #85531 Federal Way Downtown Sta - Bay 1 (SB) closed from 9:15 AM to 2:00 PM on Mon Dec 14 and Stop #85532 Federal Way Downtown Sta - Bay 2 (SB) closed from 9:15 AM to 2:00 PM on Tue Dec 15 due to construction.",
         "description": "Affected routes:\r\n187\r\n\nMon Dec 14 from 9:15 AM to 2:00 PM:\r\nFor Route 187 to Federal Way Downtown Station get on/off at: \r\nStop #85540 Federal Way Downtown Station - Bay 10 (NB)\r\n\nTue Dec 15 from 9:15 AM to 2:00 PM:\r\nFor Route 187 to Twin Lakes get on/off at: \r\nStop #85540 Federal Way Downtown Station - Bay 10 (NB)\r\n",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/187/W"
@@ -3016,10 +2616,50 @@
         "stop_id": "85531",
         "stop_name": "Federal Way Downtown Station - Bay 1",
         "alert_type": "Stop Closure",
-        "status": "upcoming",
+        "status": "ongoing",
         "header": "Stop #85531 Federal Way Downtown Sta - Bay 1 (SB) closed from 9:15 AM to 2:00 PM on Mon Dec 14 and Stop #85532 Federal Way Downtown Sta - Bay 2 (SB) closed from 9:15 AM to 2:00 PM on Tue Dec 15 due to construction.",
         "description": "Affected routes:\r\n187\r\n\nMon Dec 14 from 9:15 AM to 2:00 PM:\r\nFor Route 187 to Federal Way Downtown Station get on/off at: \r\nStop #85540 Federal Way Downtown Station - Bay 10 (NB)\r\n\nTue Dec 15 from 9:15 AM to 2:00 PM:\r\nFor Route 187 to Twin Lakes get on/off at: \r\nStop #85540 Federal Way Downtown Station - Bay 10 (NB)\r\n",
         "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/187/W"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.307777,
+          47.4958572
+        ]
+      },
+      "properties": {
+        "alert_id": "1_95697",
+        "stop_id": "49550",
+        "stop_name": "S 120th St & Roseberg Ave S",
+        "alert_type": "Stop Relocation",
+        "status": "ongoing",
+        "header": "Stop #49550 S 120th St & Roseberg Ave S (WB) relocated from Wed Sep 30 to Fri Jul 30, 2027 7:00 AM to 3:00 PM daily due to construction.",
+        "description": "Affected routes:\r\n128\r\n132\r\n\nGet on/off at:\r\nStop #49540 S 120th St & 22nd Ave S (WB)\r\nThe temporary stop on S 120th St, just west of the closed stop (WB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/3675"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.307777,
+          47.4958572
+        ]
+      },
+      "properties": {
+        "alert_id": "1_95697",
+        "stop_id": "49550",
+        "stop_name": "S 120th St & Roseberg Ave S",
+        "alert_type": "Stop Relocation",
+        "status": "ongoing",
+        "header": "Stop #49550 S 120th St & Roseberg Ave S (WB) relocated from Wed Sep 30 to Fri Jul 30, 2027 7:00 AM to 3:00 PM daily due to construction.",
+        "description": "Affected routes:\r\n128\r\n132\r\n\nGet on/off at:\r\nStop #49540 S 120th St & 22nd Ave S (WB)\r\nThe temporary stop on S 120th St, just west of the closed stop (WB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/stoproutes/3675"
       }
     },
     {
@@ -3107,26 +2747,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.200508,
-          47.6137772
-        ]
-      },
-      "properties": {
-        "alert_id": "1_98487",
-        "stop_id": "68042",
-        "stop_name": "NE 4th St & 105th Ave NE",
-        "alert_type": "Route Change",
-        "status": "ongoing",
-        "header": "ST 556 will be rerouted in downtown Bellevue from Fri Nov 27 through Thu Dec 24 due to the Snowflake Lane and holiday traffic.",
-        "description": "Affected stops:\r\nStop #85640 NE 4th St & 108th Ave NE (WB)\r\nStop #67620 Bellevue Way NE & NE 4th St (SB)\r\nStop #68035 Bellevue Way NE & Main St (NB)\r\nStop #68042 NE 4th St & 105th Ave NE (EB)\r\n\nFor ST 556 to Issaquah Highlands get on/off at:\r\nStop #68005 Bellevue Transit Center - Bay 5 (EB)\r\nStop #67640 Bellevue Way SE & Main St (SB)\r\n\nFor ST 556 to Bellevue TC get on/off at:\r\nStop #68020 Bellevue Way SE & SE 3rd St (NB)\r\nStop #68007 Bellevue Transit Center Bay 12 (NB)",
-        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/556/W"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.197021,
           47.6139107
         ]
@@ -3155,6 +2775,26 @@
         "alert_id": "1_98487",
         "stop_id": "67620",
         "stop_name": "Bellevue Way NE & NE 4th St",
+        "alert_type": "Route Change",
+        "status": "ongoing",
+        "header": "ST 556 will be rerouted in downtown Bellevue from Fri Nov 27 through Thu Dec 24 due to the Snowflake Lane and holiday traffic.",
+        "description": "Affected stops:\r\nStop #85640 NE 4th St & 108th Ave NE (WB)\r\nStop #67620 Bellevue Way NE & NE 4th St (SB)\r\nStop #68035 Bellevue Way NE & Main St (NB)\r\nStop #68042 NE 4th St & 105th Ave NE (EB)\r\n\nFor ST 556 to Issaquah Highlands get on/off at:\r\nStop #68005 Bellevue Transit Center - Bay 5 (EB)\r\nStop #67640 Bellevue Way SE & Main St (SB)\r\n\nFor ST 556 to Bellevue TC get on/off at:\r\nStop #68020 Bellevue Way SE & SE 3rd St (NB)\r\nStop #68007 Bellevue Transit Center Bay 12 (NB)",
+        "url": "https://tripplanner.kingcounty.gov/#/app/nextdepartures/routeheadway/full/556/W"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.200508,
+          47.6137772
+        ]
+      },
+      "properties": {
+        "alert_id": "1_98487",
+        "stop_id": "68042",
+        "stop_name": "NE 4th St & 105th Ave NE",
         "alert_type": "Route Change",
         "status": "ongoing",
         "header": "ST 556 will be rerouted in downtown Bellevue from Fri Nov 27 through Thu Dec 24 due to the Snowflake Lane and holiday traffic.",
