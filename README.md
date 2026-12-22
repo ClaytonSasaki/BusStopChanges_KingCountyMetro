@@ -1,6 +1,7 @@
 # KC Metro Temporary Stop Tracker
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=seattle-bus-stop-changes)
 
 Polls King County Metro's GTFS-Realtime service alerts feed every 30 minutes,
 classifies alerts as **Stop Closure**, **Stop Relocation**, or **Route Change**,
