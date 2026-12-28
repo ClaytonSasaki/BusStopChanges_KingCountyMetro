@@ -2,7 +2,9 @@ name: Refresh alerts
 
 on:
   schedule:
-    - cron: '25,55 * * * *'
+    # Temporary test (from 2026-12-28): reverted from '25,55 * * * *' to see
+    # whether the Pages deploy failures that began 2026-11-14 stop.
+    - cron: '*/10 * * * *'
   workflow_dispatch: # allow manual trigger from GitHub UI
 
 permissions:
